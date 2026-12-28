@@ -59,14 +59,14 @@
 
 <div>
 
-**Professionelles ROM-Hacking-Toolkit, das HEX-Editor, Tile-Manager und Spieltext-Woerterbuch in einem einheitlichen Oekosystem vereint.**
+**Professionelles ROM-Hacking-Toolkit, das HEX-Editor, Tile-Manager und Spieltext-Wörterbuch in einem einheitlichen Ökosystem vereint.**
 
-- STORM HEX EDITOR: Fortschrittlicher Binaereditor mit Dateninspektor und Tab-Oberflaeche.
-- STORM TILE MANAGER: Visueller Editor fuer Grafikressourcen und Tiles direkt aus ROM-Dateien.
+- STORM HEX EDITOR: Fortschrittlicher Binaereditor mit Dateninspektor und Tab-Oberfläche.
+- STORM TILE MANAGER: Visueller Editor für Grafikressourcen und Tiles direkt aus ROM-Dateien.
 - STORM GAME DICTIONARY: Werkzeug zur Erstellung von Zeichentabellen und zur Bearbeitung von Spieltexten.
-- Gemeinsamer Launcher, einheitliches Theme-System und synchronisierte Einstellungen fuer alle Programme.
+- Gemeinsamer Launcher, einheitliches Theme-System und synchronisierte Einstellungen für alle Programme.
 
-Laden Sie die ausfuehrbare .exe-Datei aus den Releases herunter und starten Sie den Launcher direkt unter Windows.
+Laden Sie die ausführbare .exe-Datei aus den Releases herunter und starten Sie den Launcher direkt unter Windows.
 
 </div>
 
