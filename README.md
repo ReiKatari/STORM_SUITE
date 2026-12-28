@@ -17,6 +17,31 @@
 
 **STORM SUITE** - профессиональная комплексная экосистема инструментов для ромхакинга, объединяющая три специализированные утилиты в едином программном пакете. В состав комплекса входят продвинутый бинарный редактор **STORM HEX EDITOR** с инспектором данных и вкладочным интерфейсом, визуальный редактор графики и тайлов **STORM TILE MANAGER** для работы с ресурсами ROM-файлов, а также **STORM GAME DICTIONARY** для создания таблиц символов и редактирования игрового текста. Все компоненты связаны общим лаунчером, единой системой тем и централизованными настройками.
 
+
+<details>
+<summary><strong>Скриншоты интерфейса</strong></summary>
+
+<p align="center">
+  <img src="assets/screenshots/game_dictionary_day.png" alt="Интерфейс комплекса STORM SUITE - game_dictionary_day" width="900"/>
+</p>
+<p align="center">
+  <img src="assets/screenshots/game_dictionary_midnight.png" alt="Интерфейс комплекса STORM SUITE - game_dictionary_midnight" width="900"/>
+</p>
+<p align="center">
+  <img src="assets/screenshots/game_dictionary_settings.png" alt="Интерфейс комплекса STORM SUITE - game_dictionary_settings" width="900"/>
+</p>
+<p align="center">
+  <img src="assets/screenshots/hex_editor_day.png" alt="Интерфейс комплекса STORM SUITE - hex_editor_day" width="900"/>
+</p>
+<p align="center">
+  <img src="assets/screenshots/hex_editor_midnight.png" alt="Интерфейс комплекса STORM SUITE - hex_editor_midnight" width="900"/>
+</p>
+<p align="center">
+  <img src="assets/screenshots/hex_editor_settings.png" alt="Интерфейс комплекса STORM SUITE - hex_editor_settings" width="900"/>
+</p>
+
+</details>
+
 ## Происхождение и форки
 
 **STORM SUITE** создан как единая рабочая среда для ромхакинга, объединяющая три профильных инструмента (бинарный HEX-редактор, редактор графических тайлов и утилиту таблиц символов) под управлением общего лаунчера с единой системой тем и централизованной конфигурацией.
